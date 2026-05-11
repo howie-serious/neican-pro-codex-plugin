@@ -1,0 +1,20 @@
+{
+  "name": "neican-pro-codex-plugin",
+  "interface": {
+    "displayName": "内参 pro Codex Plugin"
+  },
+  "plugins": [
+    {
+      "name": "neican-pro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neican-pro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

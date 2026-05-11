@@ -1,0 +1,43 @@
+{
+  "name": "neican-pro",
+  "version": "0.1.0",
+  "description": "内参 pro：面向读者的 serious AI 内参公开 API / neican CLI 查询、检索和阅读路线整理工具。",
+  "author": {
+    "name": "howie.serious",
+    "url": "https://github.com/howie-serious"
+  },
+  "homepage": "https://seriousai.candobear.com/",
+  "repository": "https://github.com/howie-serious/neican-pro-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "neican",
+    "ai-内参",
+    "serious-ai",
+    "reader",
+    "cli",
+    "api",
+    "reading-list",
+    "public-directory"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "内参 pro",
+    "shortDescription": "AI 内参读者查询与导读",
+    "longDescription": "通过 neican CLI 和 serious AI 内参公开只读 API 查询最新期数、历史期数、文章条目、标签和主题搜索结果，帮助读者生成公开阅读清单、订阅专享入口清单和主题阅读路线。插件只读取公开目录字段，不读取 Notion / Readwise 内部全文，也不写回任何数据库。",
+    "developerName": "howie.serious",
+    "category": "Personal",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://seriousai.candobear.com/",
+    "defaultPrompt": [
+      "查看最新一期 AI 内参，并给我一份今日导读",
+      "搜索内参里关于 agent workflow 的文章",
+      "列出最近的开放阅读文章"
+    ],
+    "brandColor": "#6D28D9",
+    "composerIcon": "./assets/app-icon.png",
+    "logo": "./assets/app-icon.png"
+  }
+}
